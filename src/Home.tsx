@@ -75,6 +75,12 @@ export function Home() {
           </button>
           <button
             className="quickLink"
+            onClick={() => router.push("/claudia-landing")}
+          >
+            Claudia: Synchronicity
+          </button>
+          <button
+            className="quickLink"
             onClick={() => router.push("/calculator-landing")}
           >
             BTC Retirement Calculator
