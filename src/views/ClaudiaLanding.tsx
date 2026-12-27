@@ -79,7 +79,7 @@ export function ClaudiaLanding() {
         <h2>How this project was built</h2>
         <p>
           The character at the center of this video, Claudia, isn't mine. She's
-          an open character released by anabology at{" "}
+          an open-source, AI-gennerated character released by anabology at{" "}
           <a
             href="https://claudia.gallery/"
             target="_blank"
@@ -91,10 +91,18 @@ export function ClaudiaLanding() {
           with, in the same spirit as Hatsune Miku being open to any producer.
           Since her original films were released, she's been picked up and
           reinterpreted by a growing wave of independent creators, and this
-          video is my own contribution to that body of work. I see it as part of
-          what I call Slop-Core: not a dismissal, but the word "slop" taken back
-          on purpose, as a name for work made openly, confidently, and without
-          apology using generative tools.
+          video is my own contribution to that body of work.
+        </p>
+        <p>
+          It's also part of a broader, emerging genre sometimes called
+          "slopcore." The term plays on "AI slop" — the dismissive label for
+          cheap, mass-produced AI content — but flips it: instead of hiding its
+          machine origin, slopcore work announces it openly, often making the AI
+          itself part of the subject. Where "slop" was meant as an insult,
+          slopcore wears it as a genre name, the way "punk" or "slacker" were
+          once insults before becoming identities. This video is offered in that
+          same spirit — made openly and unapologetically with generative tools,
+          not in spite of that fact but because of it.
         </p>
         <p>
           This video is the result of a creative collaboration between myself
