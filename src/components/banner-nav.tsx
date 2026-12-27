@@ -108,6 +108,9 @@ export function BannerNav(props) {
         case "synchronicity":
           router.push("/synchronicity-landing");
           break;
+        case "claudia":
+          router.push("/claudia-landing");
+          break;
         case "bitcoin-widgets":
           router.push("/bitcoin-widgets-landing");
           break;
@@ -214,6 +217,14 @@ export function BannerNav(props) {
                 onClick={itemClick}
               >
                 Synchronicity
+              </div>
+              <div
+                data-nav="claudia"
+                data-type="menuItem"
+                className="innerMenuOption"
+                onClick={itemClick}
+              >
+                Claudia: Synchronicity
               </div>
               <div
                 data-nav="calculator"
